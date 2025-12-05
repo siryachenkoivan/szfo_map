@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+   <head>
+     <!--Заголовок-->
+	 <title>Карта Северо-Западного федерального округа</title>
+	 <!--Подключаем Leaflet-->
+	 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.0/dist/leaflet.css"/>
+	 <script src="https://unpkg.com/leaflet@1.9.0/dist/leaflet.js"></script>
+	 
+	  <!--Подключаем плагин leaflet-choropleth-->
+	 <script src="https://unpkg.com/leaflet-choropleth/dist/choropleth.js"></script>
+	 
+	  <!--Подключаем плагин leaflet-groupedlayercontrol-->
+	 <link rel="stylesheet" href="https://unpkg.com/leaflet-groupedlayercontrol/dist/leaflet.groupedlayercontrol.min.css" />
+	 <script src="https://unpkg.com/leaflet-groupedlayercontrol/dist/leaflet.groupedlayercontrol.min.js"></script>
+	 
+	 <!--Подключаем библиотеку Font Awesome версия 4.7.0-->
+	 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+	 
+	 <!--Подключаем плагин Leaflet.fullscreen-->
+	 <link href="https://api.mapbox.com/mapbox.js/plugins/leaflet-fullscreen/v1.0.1/leaflet.fullscreen.css" rel="stylesheet" />
+	 <script src="https://api.mapbox.com/mapbox.js/plugins/leaflet-fullscreen/v1.0.1/Leaflet.fullscreen.min.js"></script>
+	 
+	 <!--Подключение плагина Leaflet.EasyButton-->
+	 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet-easybutton@2/src/easy-button.css">
+	 <script src="https://cdn.jsdelivr.net/npm/leaflet-easybutton@2/src/easy-button.js"></script>
+	 
+	 <!-- Подключаем плагин leaflet-search -->
+	 <link rel="stylesheet" href="https://unpkg.com/leaflet-search/dist/leaflet-search.min.css" />
+	 <script src="https://unpkg.com/leaflet-search/dist/leaflet-search.min.js"></script>
+
+	 <!-- Подключаем файл CSS со стилями -->
+	  <link rel="stylesheet" href="style.css">
+
+
+   </head>
+   
+   <body>
+      <!--Верхняя часть страницы сайта (Шапка)-->
+	  <div id = "header">
+		<!--Заголовок 1-го уровня-->
+		<h1>Карта Северо-Западного федерального округа</h1>
+	  </div>
+	  
+	  <!--Блок содержания сайта-->
+	  <div id = "main-container">
+	  
+		<!--Блок с картой-->
+		<div id = "map-container">
+			<!--Сама карта-->
+			<div id = "map"></div>
+		</div>
+		
+		<!--Блок текста-->
+		<div id = "text-container">
+			<!--Заголовок 2-го уровня-->
+			<h2>Северо-Западный федеральный округ</h2>
+			<!--Абзац-->
+			<p>
+				Северо-Западный федеральный округ (СЗФО) — один из восьми федеральных округов Российской Федерации.
+                Образован указом президента РФ от 13 мая 2000 года. Административный центр — город Санкт-Петербург.
+			</p>
+			
+			<h2>Основные характеристики</h2>
+			<p>
+				Территория округа составляет 1 687 000 км², то есть около 9,9 % от территории Российской Федерации. Округ является крупнейшим в Европейской части страны.
+                Расположен на севере и северо-западе Восточно-Европейской равнины, а также включает Кольский полуостров и Карелию; имеются Приневская низменность, Валдайская и Смоленско-Московская возвышенности (на юге), горы Хибины. Значительную часть занимают низменности и многочисленные озёра. Омывается водами Балтийского, Белого, Баренцева и Карского морей.
+                Высшая точка — гора Юдычвумчорр (Хибины, 1200,6 м).
+			</p>
+			<p>
+				Внешние границы: на северо-западе с Норвегией и Финляндией, на западе с Эстонией, Латвией, Литвой и Польшей (через Калининградскую область), а также морские границы.
+                Внутренние границы: на юге с Центральным федеральным округом, на юго-востоке и востоке с Приволжским и Уральским федеральными округами.
+			</p>
+		</div>
+	  
+	  </div>
+	  
+	  <!--Нижняя часть страницы (Подвал)-->
+	  <div id = "footer">
+		Карта подготовлена студентом КФ-КиГ4-1б Сиряченко И.В.
+		</br> <!--Перенос строки-->
+		МИИГАиК, 2025
+	  </div>
+	  
+	 <!--Подключение скриптов Leaflet-->
+	  <script src="script.js"></script>
+
+   </body>
+</html>
